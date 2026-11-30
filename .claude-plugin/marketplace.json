@@ -1,0 +1,14 @@
+{
+  "name": "muhammad-skills",
+  "description": "Muhammad's personal Claude Code skills",
+  "owner": {
+    "name": "muhammadk1607"
+  },
+  "plugins": [
+    {
+      "name": "muhammad-skills",
+      "source": "./",
+      "description": "Muhammad's personal Claude Code skills"
+    }
+  ]
+}
